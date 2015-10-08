@@ -1,7 +1,7 @@
 Welcome to the Localizabler wiki!
 
 You can contribute in few ways:
-- report issues and ideas
-- fix issues
-- proposing changes for a clean architecture
+- report issues and/or ideas
+- fix open issues
+- proposing changes towards a clean architecture
 - spreading the word
