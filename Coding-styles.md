@@ -1,0 +1,11 @@
+The coding style of this project is basically the default Xcode swift style with some personal preferences.
+To mention:
+
+- indent by tabs
+- open { on the same line as methods or keywords
+- the first line of a method should be empty if: 
+    *the code is long and makes it indistinguishable from the method name; 
+    *the method has more than 2-3 lines
+- protocols must be implemented in extensions in the same class where are needed, not with pragma mark
+- code should not exceed much the page guideline. long methods should be split in multiple lines
+- use RCLog instead print
