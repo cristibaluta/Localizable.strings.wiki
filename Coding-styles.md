@@ -8,4 +8,4 @@ To mention:
     *the method has more than 2-3 lines
 - protocols must be implemented in extensions in the same class where are needed, not with pragma mark
 - code should not exceed much the page guideline. long methods should be split in multiple lines
-- use RCLog instead print
+- use RCLog instead print because it shows you the file and line numbers
