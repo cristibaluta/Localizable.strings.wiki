@@ -6,6 +6,7 @@ To mention:
 - the first line of a method should be empty if: 
     *the code is long and makes it indistinguishable from the method name; 
     *the method has more than 2-3 lines
-- protocols must be implemented in extensions in the same class where are needed, not with pragma mark
+- protocols must be implemented in extensions in the same class where are needed, not with MARKs
+- leave an empty line between methods, but two before a MARK and one after
 - code should not exceed much the page guideline. long methods should be split in multiple lines
 - use RCLog instead print because it shows you the file and line numbers
