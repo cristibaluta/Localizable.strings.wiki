@@ -11,3 +11,4 @@ To mention:
 - leave an empty line between methods, but two before a MARK and one after
 - code should not exceed much the page guideline. long methods should be split in multiple lines
 - use RCLog instead print because it shows you the file and line numbers
+- do not use 'self' unless you are in a closure and is really necessary
