@@ -16,3 +16,6 @@
 - option to remove keywords
 - option to rearrange and rename keywords, along with the comments
 - option to beautify the files by arranging keys in the same order as the Base
+
+##For the distant future
+If the app goes well it should become a portal between individual developers, and i mean to request translations in exchange for translations in languages you don't know.
