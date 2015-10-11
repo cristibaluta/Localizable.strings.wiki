@@ -5,7 +5,7 @@
 - search in keys and translations
 - save the changes of each file and take care of escaping
 - if one language didn't had a specific term, add it if was translated
-- support multiple line translations
+- support multiline translations
 
 ###Second release:
 
