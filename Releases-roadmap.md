@@ -15,6 +15,11 @@
 - option to rearrange and rename the terms and comments. You normally don't see comments, you should enter in an editing mode where you can see them
 - option to sync all the terms, translations, and comments with the currently selected language file
 
+###Third release:
+
+- manage Android localizations
+- and even more platforms?
+
 ##Distant future idea
 
 - if the app goes well it should become a portal between individual developers, and i mean to request translations in exchange for translations in languages you don't know. This will require accounts and a Parse backend.
