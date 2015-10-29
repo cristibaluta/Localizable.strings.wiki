@@ -1,6 +1,6 @@
 Welcome to the Localizabler wiki!
 
-![](http://ralcr.com/localizabler2.png)
+![](http://ralcr.com/localizabler3.png)
 
 You can contribute in few ways:
 - report issues and/or ideas
