@@ -3,6 +3,7 @@ To mention:
 
 - indent by tabs
 - open { on the same line as methods or keywords
+- leave a space when opening ( of a method that has parameters, and don't leave any space otherwise
 - the first line of a method should be empty if: 
     *the code is long and makes it indistinguishable from the method name; 
     *the method has more than 2-3 lines
